@@ -6,22 +6,6 @@ const HARDCODED_POSTS = [
     desc_en: "Understanding how geospatial thinking transforms data.",
     desc_az: "Geoməkan düşüncəsinin məlumatları necə dəyişdirdiyini anla.",
     date: "2026-03-28"
-  },
-  {
-    slug: "webgis",
-    title_en: "What is WebGIS?",
-    title_az: "WebGIS nədir?",
-    desc_en: "Understanding web-based GIS systems.",
-    desc_az: "Veb əsaslı GIS sistemlərinin izahı.",
-    date: "2026-03-20"
-  },
-  {
-    slug: "geostack-build",
-    title_en: "How is GeoStack built?",
-    title_az: "GeoStack necə qurulub?",
-    desc_en: "My experience building a WebGIS platform.",
-    desc_az: "WebGIS platforması qurarkən təcrübəm.",
-    date: "2026-03-26"
   }
 ];
 
